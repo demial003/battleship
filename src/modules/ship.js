@@ -19,4 +19,4 @@ const ship = (len) => {
   return { hit, getHits, isSunk, getLength };
 };
 
-module.exports = { ship };
+export { ship };

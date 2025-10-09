@@ -1,0 +1,18 @@
+  body{
+    display: flex;
+    flex-direction: row;
+    gap:  50px;
+  }
+
+  #container1, #container2{
+    display: grid;
+    grid-template-columns: repeat(10, 50px);
+    /* grid-gap: 5px; */
+  }
+
+
+  .cell{
+    border: 0.5px solid black;
+    height: 50px;
+    width: 50px;
+  }

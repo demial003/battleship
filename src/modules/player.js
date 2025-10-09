@@ -10,4 +10,4 @@ const computer = () => {
   return { gb };
 };
 
-module.exports = { computer, human };
+export { computer, human };

@@ -54,4 +54,4 @@ const gameboard = () => {
   return { placeShip, getShips, receiveAttack, getMissed, allShipsSunk };
 };
 
-module.exports = { gameboard };
+export { gameboard };

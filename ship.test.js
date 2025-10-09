@@ -1,4 +1,4 @@
-import { ship } from "./modules/ship";
+import { ship } from "./src/modules/ship";
 
 test("ship hit function", () => {
   const s1 = ship(4);

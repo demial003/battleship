@@ -1,9 +1,9 @@
 const renderBoard = () => {
   const body = document.querySelector("body");
   const c1 = document.createElement("div");
-  c1.id = "container1";
+  c1.id = "board1";
   const c2 = document.createElement("div");
-  c2.id = "container2";
+  c2.id = "board2";
 
   body.appendChild(c1)
   body.appendChild(c2)
@@ -12,7 +12,7 @@ const renderBoard = () => {
     for (let j = 0; j < 10; j++) {
       const cell = document.createElement("div");
       cell.classList.add("cell");
-      cell.id = String.fromCharCode("a".charCodeAt(0) + i) + (j + 1);
+      cell.id = "board1" + String.fromCharCode("a".charCodeAt(0) + j) + (i + 1);
       c1.appendChild(cell);
     }
   }
@@ -21,7 +21,7 @@ const renderBoard = () => {
     for (let j = 0; j < 10; j++) {
       const cell = document.createElement("div");
       cell.classList.add("cell");
-      cell.id = String.fromCharCode("a".charCodeAt(0) + i) + (j + 1);
+      cell.id = "board2" + String.fromCharCode("a".charCodeAt(0) + j) + (i + 1);
       c2.appendChild(cell);
     }
   }

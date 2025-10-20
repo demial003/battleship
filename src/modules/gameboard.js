@@ -20,7 +20,7 @@ const gameboard = () => {
   const getMissed = () => missed;
 
   const receiveAttack = (pos1, pos2) => {
-    if (ships.hasOwnProperty([pos1, pos2])) {
+    if (Object.hasOwn(ships, [pos1, pos2])) {
       ships[[pos1, pos2]].hit();
       return true;
     } else {

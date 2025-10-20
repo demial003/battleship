@@ -1,5 +1,4 @@
 import { gameboard } from "./src/modules/gameboard.js";
-import { ship } from "./src/modules/ship.js";
 
 test("placing ships on gameboard", () => {
   const gb = gameboard();

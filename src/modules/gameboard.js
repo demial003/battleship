@@ -22,8 +22,10 @@ const gameboard = () => {
   const receiveAttack = (pos1, pos2) => {
     if (ships.hasOwnProperty([pos1, pos2])) {
       ships[[pos1, pos2]].hit();
+      return true;
     } else {
       missed.push([pos1, pos2]);
+      return false;
     }
   };
 
